@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>تفاصيل الدين - دَين</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden font-display">
+<!-- Header / TopAppBar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_forward</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">تفاصيل الدَّين</h2>
+<div class="size-12 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl text-slate-900 dark:text-slate-100">more_vert</span>
+</div>
+</div>
+<!-- Friend Profile Section -->
+<div class="flex p-6 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-primary/20 shadow-lg" data-alt="صورة شخصية لصديق مقرب بابتسامة هادئة" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWWwIuXVFzRukLY1k6ILjje7juFkDiing6t15rAr-EuPFmZ0DdKKoT_hA6frPK440RQPPjfveSYaGkdS_hSWNTW2ykv7JSwJlZ3EtlN8b4OZJPA7A_8kNc_Bm9MdT2u8VeBR1NvV2VhGro1QPRN2-3Z7F7H9GaSbM0jQSBdV_rBxfmVi4YKkBO2KDJw-5-sb0PytgcRR6H5_o7QmTY82KXHYsiTwjNNl0HXh1Gr3Zm5BDm_9Y_e1H5KYb5Ln7f30XLdBLHh1aJNLu5");'>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight text-center">أحمد محمد</p>
+<p class="text-primary font-medium leading-normal text-center">صديق مقرب</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Cards -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-5 bg-primary/10 border border-primary/5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium">المبلغ الإجمالي</p>
+<p class="text-primary tracking-tight text-xl font-bold">٥٠٠ ج.م</p>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-5 bg-primary/10 border border-primary/5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium">الحالة</p>
+<div class="flex items-center gap-2">
+<span class="size-2 rounded-full bg-yellow-500"></span>
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold">قيد الانتظار</p>
+</div>
+</div>
+<div class="flex min-w-full flex-col gap-2 rounded-xl p-5 bg-primary/10 border border-primary/5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium">الأيام المتبقية</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold">٣ أيام (٢٥ أكتوبر)</p>
+</div>
+</div>
+<!-- Activity Timeline -->
+<div class="px-4 pt-6 pb-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">سجل النشاط</h3>
+</div>
+<div class="grid grid-cols-[40px_1fr] gap-x-4 px-6 relative">
+<!-- Item 1: Added -->
+<div class="flex flex-col items-center gap-0">
+<div class="bg-primary text-white rounded-full p-1.5 z-10">
+<span class="material-symbols-outlined text-[20px] block">add</span>
+</div>
+<div class="w-[2px] bg-primary/20 flex-grow my-1"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-none mb-1">تم إضافة الدين</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">١٠ أكتوبر ٢٠٢٣</p>
+</div>
+<!-- Item 2: Reminder -->
+<div class="flex flex-col items-center gap-0">
+<div class="bg-primary/20 text-primary rounded-full p-1.5 z-10">
+<span class="material-symbols-outlined text-[20px] block">notifications</span>
+</div>
+<div class="w-[2px] bg-primary/20 flex-grow my-1"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-none mb-1">تم إرسال تذكير</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">١٥ أكتوبر ٢٠٢٣</p>
+</div>
+<!-- Item 3: Partial Payment -->
+<div class="flex flex-col items-center gap-0">
+<div class="bg-primary/20 text-primary rounded-full p-1.5 z-10">
+<span class="material-symbols-outlined text-[20px] block">payments</span>
+</div>
+<div class="w-[2px] bg-primary/20 h-10 hidden"></div>
+</div>
+<div class="flex flex-1 flex-col pb-4">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-none mb-1">دفعة جزئية - ١٠٠ ج.م</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">٢٠ أكتوبر ٢٠٢٣</p>
+<div class="mt-2 p-3 bg-slate-100 dark:bg-primary/5 rounded-lg border border-slate-200 dark:border-primary/10">
+<p class="text-xs text-slate-600 dark:text-slate-400">"دفعتهم كاش وأنا في الشغل"</p>
+</div>
+</div>
+</div>
+<!-- Spacer for FAB/Footer -->
+<!-- Fixed Action Button -->
+<div class="fixed bottom-24 left-6 z-50">
+<button class="size-16 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl">check_circle</span>
+</button>
+</div><nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-primary/10 px-4 pb-6 pt-3 flex justify-between items-center z-40 max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="{{DATA:SCREEN:SCREEN_5}}">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">receipt_long</span>
+<span class="text-[10px] font-bold">الديون</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_3}}">
+<span class="material-symbols-outlined text-[26px]">shield_with_heart</span>
+<span class="text-[10px] font-medium">الثقة</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_10}}">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium">حسابي</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .trust-gauge {
+            background: conic-gradient(from 180deg at 50% 50%, #0ea03e 0deg, #0ea03e 300deg, #e5e7eb 300deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Header -->
+<header class="flex items-center justify-between p-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="Profile picture of Mohamed" class="w-full h-full object-cover" data-alt="A smiling young man profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbsdN_HPmwT4jzYLFwPuC7T3qozTO9lMF6qpJKDwz4cCXu_kU06FnHk-Ttp6kdCz8bjbrygnGq2YQ2vOO4ZOnnqvPhekVmNEfu_SY4hzD4mIm2QvYNjTy6qPxb0Ltb165w-5TOdVcoEcU1CsSmE_2mh4TY306UfnSzri7qA_T2Am7BDvqMrPGLqZZxLzwwD-mlbCqIzgxoT5cBbTPALWjnJXCZzLIjkAAM_a58VvpP-LYtG6jvt90OnEsrcEyKUZAHB_tnlC6Xqzg1"/>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400">أهلاً بك</p>
+<h1 class="text-lg font-bold leading-tight">أهلاً يا محمد</h1>
+</div>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-white dark:bg-slate-800 shadow-sm border border-primary/10">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-200">notifications</span>
+</button>
+</header>
+<main class="px-4 space-y-6">
+<!-- Trust Score Card -->
+<div class="relative overflow-hidden bg-white dark:bg-slate-900 p-6 rounded-xl shadow-sm border border-primary/5">
+<div class="flex items-center justify-between mb-4">
+<div>
+<h3 class="text-lg font-bold">مؤشر الثقة بتاعك</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">ثقتك هي رأس مالك</p>
+</div>
+<button class="text-primary text-sm font-semibold flex items-center gap-1">
+                    التفاصيل <span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+</div>
+<div class="flex justify-center py-4">
+<div class="relative size-40 rounded-full border-8 border-slate-100 dark:border-slate-800 flex items-center justify-center">
+<!-- Simple CSS Gauge Mockup -->
+<div class="absolute inset-0 rounded-full border-8 border-primary border-t-transparent border-l-transparent -rotate-45"></div>
+<div class="text-center">
+<span class="text-4xl font-bold text-primary block">850</span>
+<span class="text-xs font-medium text-slate-400">ممتاز</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Financial Summary -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl shadow-sm border border-primary/10">
+<div class="size-8 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-primary">trending_up</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">ليّ فلوس</p>
+<p class="text-xl font-bold text-primary">1,500 ج.م</p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl shadow-sm border border-primary/10">
+<div class="size-8 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-blue-600">trending_down</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">عليّ فلوس</p>
+<p class="text-xl font-bold text-blue-600">400 ج.م</p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="space-y-3">
+<h3 class="font-bold text-slate-800 dark:text-slate-200 px-1">الوصول السريع</h3>
+<div class="flex justify-between gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex flex-col items-center gap-2 min-w-[80px]">
+<button class="size-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">add_card</span>
+</button>
+<span class="text-xs font-medium">إضافة دَين</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[80px]">
+<button class="size-14 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center border border-primary/10 shadow-sm">
+<span class="material-symbols-outlined text-primary">request_quote</span>
+</button>
+<span class="text-xs font-medium">طلب فلوس</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[80px]">
+<button class="size-14 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center border border-primary/10 shadow-sm">
+<span class="material-symbols-outlined text-primary">qr_code_scanner</span>
+</button>
+<span class="text-xs font-medium">مسح QR</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[80px]">
+<button class="size-14 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center border border-primary/10 shadow-sm">
+<span class="material-symbols-outlined text-primary">person_add</span>
+</button>
+<span class="text-xs font-medium">دعوة صديق</span>
+</div>
+</div>
+</div>
+<!-- Recent Activity -->
+<div class="space-y-3">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">آخر المعاملات</h3>
+<button class="text-sm text-primary font-medium">الكل</button>
+</div>
+<div class="space-y-3">
+<!-- Transaction Item 1 -->
+<div class="flex items-center justify-between bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-primary/5">
+<div class="flex items-center gap-3">
+<div class="size-11 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+<img alt="Ahmed Ali" class="w-full h-full object-cover" data-alt="A man with a beard smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkMtILUwePBdmAgbsFdoWbctTlmoT_sGCM_W9Mvwhjfnc9Q6B5g_H4jIW6A_WXlKw1BN0UG7gowVJl7ni2tVOsqspQ3rkuC6Ueu0mubrPLYxipmTVZvZQm8oSJ0f7LGwbcV4409AalyKBoR679H0BPpEKBqc7N_LGBGaZGXjG63e9lQAtcYdT-iOD_tG7xmP0ILho5V0z_7D9sJjs8PMg8HQq8kKx3v-pATGmRoB-j7iYAB6-XNPFdC8Fm3YA4vB8FCeKSNbLzIFPu"/>
+</div>
+<div>
+<p class="font-bold text-sm">أحمد علي</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[14px]">arrow_outward</span>
+<p class="text-[11px] text-slate-400">سلفته فلوس</p>
+</div>
+</div>
+</div>
+<div class="text-left">
+<p class="font-bold text-primary text-sm">500 ج.م</p>
+<p class="text-[10px] text-orange-500 font-medium">متبقي 3 أيام</p>
+</div>
+</div>
+<!-- Transaction Item 2 -->
+<div class="flex items-center justify-between bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-primary/5">
+<div class="flex items-center gap-3">
+<div class="size-11 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+<img alt="Sara Ahmed" class="w-full h-full object-cover" data-alt="A woman with glasses smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvF4Tsqc1_N0JRVkRer25-x6bQ_Tab5R5jL51p4RAVqyoKXA99ZJM9C810LcEMZEJvT5ECpST3zJr8sHAq4_rlzHNL3LluIp2qvhAmaWswAzUFOHpj7WeoJbEuMXgRdRP4UNVm2JT_toUc7noygvteEu-NJNXGfk_lsOzROnKd_PwdSS2tXs_2CJc3Ng45rHr2Eoler3zWuaQmB3CJMAKYFHKsSCJGYrIeVnKbAx8etUixvEle_2j9MCPJn_jsCvzMIeDHTYr8vOpZ"/>
+</div>
+<div>
+<p class="font-bold text-sm">سارة أحمد</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-blue-500 text-[14px]">arrow_downward</span>
+<p class="text-[11px] text-slate-400">استلفت منها</p>
+</div>
+</div>
+</div>
+<div class="text-left">
+<p class="font-bold text-blue-600 text-sm">200 ج.م</p>
+<p class="text-[10px] text-slate-400 font-medium">منذ يومين</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 left-6 size-16 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-primary/10 px-4 pb-6 pt-3 flex justify-between items-center z-40">
+<a class="flex flex-col items-center gap-1 text-primary" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined font-fill text-[26px]" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[10px] font-bold font-display">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_5}}">
+<span class="material-symbols-outlined text-[26px]">receipt_long</span>
+<span class="text-[10px] font-medium font-display">الديون</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_3}}">
+<span class="material-symbols-outlined text-[26px]">shield_with_heart</span>
+<span class="text-[10px] font-medium font-display">الثقة</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_10}}">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium font-display">حسابي</span>
+</a>
+</nav>
+</body></html>

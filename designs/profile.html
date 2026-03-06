@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Main Container -->
+<div class="max-w-md mx-auto min-h-screen flex flex-col pb-24">
+<!-- Header -->
+<div class="flex items-center justify-between p-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-10">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_forward</span>
+</button>
+<h1 class="text-xl font-bold font-display">الملف الشخصي</h1>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">settings</span>
+</button>
+</div>
+<!-- Profile Section -->
+<div class="flex flex-col items-center px-4 py-6">
+<div class="relative">
+<div class="size-28 rounded-full border-4 border-primary/20 p-1">
+<div class="size-full rounded-full bg-cover bg-center" data-alt="User profile portrait of a middle-aged man" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4-3MfpFblEsf4k64g9yJAEegQw7mgqxUEmVhVWU4kB9PG45Gq7F2c4hdpkvAwYu3rDEp3SjWC220mQb1MTSkokf0nc30qIxXWkh_PYOLiUZ3Dj-ehAHUIr0XyLkNwALyJ23Vhv5_dC0sg2Sqt9PSXnRYaeJHYYuxHlhobk2LPT-hYaBWusGDrXe1UUt2bap3PP5FruCdu9b1Ecyn_PoJcX6xGpVjlYHX-phyfo0edTNWAyZNTACcuJLubuKo9nwyC8611mxtj7N_1')"></div>
+</div>
+<div class="absolute bottom-1 left-1 bg-primary text-white size-7 rounded-full flex items-center justify-center border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h2 class="text-2xl font-bold font-display text-slate-900 dark:text-slate-100">أحمد محمد</h2>
+<div class="flex items-center justify-center gap-1 mt-1">
+<span class="text-primary font-bold">موثوق ⭐</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm">•</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm">عضو منذ ٢٠٢٣</span>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-3 gap-3 px-4">
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">المعاملات</p>
+<p class="text-lg font-bold text-primary font-display">٤,٥٠٠</p>
+<p class="text-[10px] text-slate-400">ج.م</p>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">النقاط</p>
+<p class="text-lg font-bold text-primary font-display">١٢٥٠</p>
+<p class="text-[10px] text-slate-400">نقطة</p>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col items-center">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">الالتزام</p>
+<p class="text-lg font-bold text-primary font-display">٩٨%</p>
+<p class="text-[10px] text-slate-400">تقييم</p>
+</div>
+</div>
+<!-- Settings List -->
+<div class="px-4 mt-8 space-y-2">
+<h3 class="text-sm font-bold text-slate-500 dark:text-slate-400 px-2 mb-3">الإعدادات العامة</h3>
+<a class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors border border-slate-100 dark:border-slate-800" href="#">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">person</span>
+</div>
+<span class="font-bold text-slate-800 dark:text-slate-100">تعديل الملف الشخصي</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_left</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors border border-slate-100 dark:border-slate-800" href="#">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<span class="font-bold text-slate-800 dark:text-slate-100">التنبيهات</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_left</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors border border-slate-100 dark:border-slate-800" href="#">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<span class="font-bold text-slate-800 dark:text-slate-100">الخصوصية والأمان</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_left</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors border border-slate-100 dark:border-slate-800" href="#">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-slate-800 dark:text-slate-100">اللغة</span>
+<span class="text-xs text-slate-500">العربية</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_left</span>
+</a>
+<button class="w-full flex items-center justify-between p-4 bg-red-50 dark:bg-red-900/10 rounded-xl hover:bg-red-100 dark:hover:bg-red-900/20 transition-colors border border-red-100 dark:border-red-900/20 mt-4 group">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-red-100 dark:bg-red-900/30 rounded-lg flex items-center justify-center text-red-600">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<span class="font-bold text-red-600">تسجيل الخروج</span>
+</div>
+</button>
+</div>
+<!-- Version Info -->
+<div class="mt-auto py-8 text-center text-slate-400 text-xs">
+<p>إصدار التطبيق 2.4.0 (مستقر)</p>
+<p class="mt-1">DAYN - صنع بكل حب في مصر</p>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-slate-100 dark:border-slate-800 px-6 py-3 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_5}}">
+<span class="material-symbols-outlined text-[26px]">receipt_long</span>
+<span class="text-[10px] font-medium">الديون</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="{{DATA:SCREEN:SCREEN_3}}">
+<span class="material-symbols-outlined text-[26px]">shield_with_heart</span>
+<span class="text-[10px] font-medium">الثقة</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="{{DATA:SCREEN:SCREEN_10}}">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">person</span>
+<span class="text-[10px] font-bold">حسابي</span>
+</a>
+</div>
+</div>
+</body></html>

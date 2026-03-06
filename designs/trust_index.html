@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Cairo', sans-serif; }
+        .gauge-container {
+            position: relative;
+            width: 200px;
+            height: 100px;
+            overflow: hidden;
+        }
+        .gauge-arc {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 15px solid #cfe7d7;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+            transform: rotate(-45deg);
+        }
+        .gauge-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 15px solid #0ea03e;
+            border-bottom-color: transparent;
+            border-left-color: transparent;
+            transform: rotate(90deg); /* Adjust based on score */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col pb-24">
+<!-- Header -->
+<header class="flex items-center justify-between p-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-10">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_forward</span>
+</button>
+<h1 class="text-lg font-bold">مؤشر الثقة</h1>
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">info</span>
+</button>
+</header>
+<!-- Score Gauge Section -->
+<section class="flex flex-col items-center py-8 px-4 bg-white dark:bg-slate-900/50 mx-4 mt-4 rounded-xl shadow-sm border border-primary/10">
+<div class="relative flex flex-col items-center">
+<!-- Gauge Visualization -->
+<div class="gauge-container mb-[-40px]">
+<div class="gauge-arc"></div>
+<div class="gauge-fill" style="transform: rotate(110deg);"></div>
+</div>
+<div class="text-center z-10">
+<span class="text-5xl font-bold text-primary">850</span>
+<p class="text-sm text-slate-500 mt-1">من 1000</p>
+</div>
+</div>
+<div class="mt-6 text-center">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-primary/20 text-primary font-bold text-sm mb-2">
+                    درجة ممتازة
+                </div>
+<p class="text-sm text-slate-600 dark:text-slate-400">ثقتك في السوق عالية جداً وده بيخليك مستخدم موثوق</p>
+</div>
+</section>
+<!-- Progress Chart (Monthly) -->
+<section class="mt-8 px-4">
+<h2 class="text-lg font-bold mb-4">تطور مستواك</h2>
+<div class="bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-primary/10">
+<div class="flex items-end justify-between h-32 gap-2">
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-12"></div>
+<span class="text-[10px] text-slate-500">يناير</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/40 rounded-t-md h-16"></div>
+<span class="text-[10px] text-slate-500">فبراير</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/60 rounded-t-md h-20"></div>
+<span class="text-[10px] text-slate-500">مارس</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/80 rounded-t-md h-24"></div>
+<span class="text-[10px] text-slate-500">ابريل</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary rounded-t-md h-28 border-t-2 border-white/20"></div>
+<span class="text-[10px] text-primary font-bold">مايو</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Why this score? -->
+<section class="mt-8 px-4">
+<h2 class="text-lg font-bold mb-4">ليه درجتك كدة؟</h2>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-900/50 rounded-xl border border-primary/10">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">سرعة السداد</p>
+<p class="text-xs text-slate-500">بتسدد قبل ميعادك بـ 3 أيام في المتوسط</p>
+</div>
+<div class="text-primary font-bold text-sm">+40</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-900/50 rounded-xl border border-primary/10">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">حجم المديونية</p>
+<p class="text-xs text-slate-500">استخدامك للرصيد متوازن ومناسب لدخلك</p>
+</div>
+<div class="text-primary font-bold text-sm">+25</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-900/50 rounded-xl border border-primary/10">
+<div class="size-10 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">الثقة الاجتماعية</p>
+<p class="text-xs text-slate-500">عندك 15 صديق موثوق على التطبيق</p>
+</div>
+<div class="text-primary font-bold text-sm">+15</div>
+</div>
+</div>
+</section>
+<!-- How to improve -->
+<section class="mt-8 px-4 mb-8">
+<h2 class="text-lg font-bold mb-4">إزاي تعلي مؤشرك؟</h2>
+<div class="bg-primary/5 rounded-xl p-4 border-r-4 border-primary">
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<p class="text-sm">حاول تسدد المعاملات الصغيرة بسرعة عشان ترفع نشاط حسابك.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<p class="text-sm">ادعو ناس ثقة من معارفك يستخدموا DAYN.</p>
+</li>
+</ul>
+<button class="w-full mt-4 py-3 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-all">
+                    اعرف أكتر عن النصايح
+                </button>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-primary/10 px-4 pb-6 pt-3 flex justify-between items-center z-40">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_5}}">
+<span class="material-symbols-outlined text-[26px]">receipt_long</span>
+<span class="text-[10px] font-medium">الديون</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="{{DATA:SCREEN:SCREEN_3}}">
+<span class="material-symbols-outlined text-[26px] fill-current" style="font-variation-settings: 'FILL' 1">shield_with_heart</span>
+<span class="text-[10px] font-bold">الثقة</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="{{DATA:SCREEN:SCREEN_10}}">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium">حسابي</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0ea03e",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
+            },
+            fontFamily: {
+              "display": ["Cairo", "Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-white dark:bg-slate-900 shadow-sm">
+<!-- Top App Bar -->
+<div class="flex items-center bg-slate-50 dark:bg-slate-800/50 p-4 border-b border-slate-200 dark:border-slate-700 justify-between sticky top-0 z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer hover:bg-slate-200 dark:hover:bg-slate-700 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">إضافة دَين جديد</h2>
+<div class="size-10"></div> <!-- Placeholder for symmetry -->
+</div>
+<div class="flex-1 overflow-y-auto px-4 pb-32">
+<!-- Debt Type Selector -->
+<div class="pt-6 pb-4">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold mb-3">نوع العملية</p>
+<div class="grid grid-cols-2 gap-3 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl">
+<button class="flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-white dark:bg-slate-700 shadow-sm text-primary font-bold">
+<span class="material-symbols-outlined">call_made</span>
+                        سلفته (لِـه)
+                    </button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 rounded-lg text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-200/50 dark:hover:bg-slate-700/50">
+<span class="material-symbols-outlined">call_received</span>
+                        استلفت (عـليّ)
+                    </button>
+</div>
+</div>
+<!-- Amount Input -->
+<div class="py-3">
+<label class="flex flex-col w-full">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold pb-2">المبلغ (جنيه مصري)</p>
+<div class="flex items-center relative group">
+<span class="absolute right-4 text-primary font-bold text-xl">EGP</span>
+<input class="form-input w-full h-16 pr-16 pl-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-2xl font-bold focus:ring-2 focus:ring-primary focus:border-primary transition-all placeholder:text-slate-300 dark:placeholder:text-slate-600" placeholder="0.00" step="0.01" type="number"/>
+</div>
+</label>
+</div>
+<!-- Friend Selection -->
+<div class="py-3">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold pb-2">اختر الصديق</p>
+<div class="relative mb-4">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="form-input w-full h-12 pr-12 pl-4 rounded-xl border-none bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary transition-all placeholder:text-slate-400" placeholder="ابحث بالاسم أو الرقم..." type="text"/>
+</div>
+<!-- Quick Selection List -->
+<div class="flex gap-4 overflow-x-auto pb-2 no-scrollbar">
+<div class="flex flex-col items-center gap-1 shrink-0">
+<div class="size-14 rounded-full bg-primary/10 flex items-center justify-center text-primary border-2 border-dashed border-primary/30">
+<span class="material-symbols-outlined">add</span>
+</div>
+<span class="text-xs font-medium">جديد</span>
+</div>
+<div class="flex flex-col items-center gap-1 shrink-0">
+<img alt="Profile" class="size-14 rounded-full border-2 border-primary" data-alt="User profile picture of Ahmed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFf9Io-tpo3jHnvnb9GzSi5SOz-DPOsAb9FqvI1dvFssHEQwyvywL9K6LQnvEgZsd2eMELDBhuEfDg5mGpScpjphx6WJtjQ5QfNtDj1eWVMBzqI2IuDzF3FwzVNw9Oxnxcl48lsboh_9wpGtg6ennZsvhJKfmnTVYX8cPph9Zy6WyTMMf58F2Rx1iQr2yab3qmwUMUfMfGJaTcAOvHRL-puntyVnUw0OMGpz0dw9uu2B1GUscdeR6QM53uFz5hidQKSrn-KnGpcrwX"/>
+<span class="text-xs font-medium">أحمد</span>
+</div>
+<div class="flex flex-col items-center gap-1 shrink-0">
+<img alt="Profile" class="size-14 rounded-full border-2 border-transparent" data-alt="User profile picture of Sarah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-s3cTG4g-KSWr4VdG6I_AvduZ1onROEsInhJkUFBW_diYOYJTlbG4dUkOLFfFcO8NJXFv5QTGmsn-ebnc1HskzV7xvXLidR8OUhrwJ2MW0nK7pF0zUmKe1a7WPRRIZb3h_ShfUx0mWxVnRi6sfoRDr5SsNsZrkIllbmuhHPaLxcB5nXOH_fPAonShg_M0bBNQpwmN9z-TlPCUkYPRvheXaX6Mb1MQ1yvpZXNgl53_n_MJtrRjN4cEgmDbLu30Z6f7rezwvMItJTvW"/>
+<span class="text-xs font-medium">سارة</span>
+</div>
+<div class="flex flex-col items-center gap-1 shrink-0">
+<img alt="Profile" class="size-14 rounded-full border-2 border-transparent" data-alt="User profile picture of Mostafa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj-O7pP9hPBUmV3W91usPiX4eYw7Uqn0FWG1XqXGtzVqkfFrKHZzn8JHpNZQS_4gsM2MkZa3EVmbTS55CBytQMB3RegYpVpqSEWO4y7kRhjVDKvJvg68NmlNe9jPMKIMW7MWGNOJY8KhngaLSy2E0axCvwVHsn2xWmEO2uBkWboi0AWqzbaQtFyNMq3SPQOrQMdGcMNp4jrDKb0Na08NAAjWrVYhSbupKHi-Q1r5FL1ogjCS9ZtNoABLevqnwaLYu9-c5Nvt7ezDaA"/>
+<span class="text-xs font-medium">مصطفى</span>
+</div>
+<div class="flex flex-col items-center gap-1 shrink-0">
+<img alt="Profile" class="size-14 rounded-full border-2 border-transparent" data-alt="User profile picture of Mariam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt4synqwP98D4tzMms_NnfTHhLMzin7szBs4w6mOxqV7kXX_rdLAtsxq1qUzYbpOny8J2po5a_Qf7xh_m7JystMlBoCA9B9o3dd-7qfvljZttUaayKPIMCK9-B8Ng05jYEPb8NDefkh5bGZ1H9QlT5fQQtatyFRTKJp-fSEjym8KG1XVMX5nGcX1M6LixRCgEW71BdFK4tIKAHg1sC3LsBax5LBRpZxuoYbHNeGVQntspam92g_ROPPBOP8SdJotcce9LMVN4gVbdF"/>
+<span class="text-xs font-medium">مريم</span>
+</div>
+</div>
+</div>
+<!-- Due Date & Notes -->
+<div class="grid grid-cols-1 gap-4 py-3">
+<label class="flex flex-col">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold pb-2">تاريخ الاستحقاق (اختياري)</p>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400">calendar_today</span>
+<input class="form-input w-full h-12 pr-12 pl-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary" type="date"/>
+</div>
+</label>
+<label class="flex flex-col">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold pb-2">ملاحظات</p>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-4 text-slate-400">edit_note</span>
+<textarea class="form-textarea w-full min-h-[100px] pr-12 pl-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary" placeholder="عشان إيه؟ (مثلاً: غدوة إمبارح)"></textarea>
+</div>
+</label>
+</div>
+</div>
+<!-- Bottom Action Button -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto p-4 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-lg">إضافة دَين</span>
+</button>
+</div>
+</div>
+</body></html>

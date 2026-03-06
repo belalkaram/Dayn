@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Cairo", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top Section / Logo Placeholder -->
+<div class="flex flex-col items-center justify-center pt-16 pb-8">
+<div class="w-20 h-20 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-5xl">payments</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-[32px] font-bold leading-tight px-4 text-center">أهلاً بيك في دَين</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base mt-2">سجل دخولك لإدارة ديونك بسهولة</p>
+</div>
+<!-- Form Section -->
+<div class="flex flex-col max-w-[480px] w-full mx-auto px-6 py-4">
+<label class="flex flex-col w-full mb-6">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold leading-normal pb-2">رقم الهاتف</p>
+<div class="flex w-full items-stretch rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 focus-within:border-primary transition-colors">
+<!-- Country Code / Flag -->
+<div class="flex items-center gap-2 px-4 bg-slate-50 dark:bg-slate-800 border-l border-slate-200 dark:border-slate-700">
+<img alt="Egypt Flag" class="w-6 h-auto rounded-sm" data-alt="علم مصر الصغير" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhrODmmp207zJikc7qpaemiyuIIKmIUyF10wve6Qn9FzoUcJGi05L0-sT9Jp9qk-hzZ31x11980GdL33nNVX9MT80ymMreChPJu1iafwd3lO53fs9jDhHP5YojAqhP120Lb9fD6yxGHn-s3-ussSc2CZPz9k3EHcJQTkC8cy-ajdzNJgYfclgKllsjqtUKug5VKAqgw_BziU1Zu1nslAiKsENA05fORGXogHRJUgxjcvBqIN3eiJgWPpeSMKXiMWvLWWE2P9-TKvhJ"/>
+<span class="text-slate-600 dark:text-slate-400 font-medium text-sm" dir="ltr">+20</span>
+</div>
+<!-- Input -->
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent py-4 px-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:ring-0 text-lg font-medium" placeholder="123 456 7890" type="tel"/>
+<div class="flex items-center px-4 text-slate-400">
+<span class="material-symbols-outlined">phone_iphone</span>
+</div>
+</div>
+</label>
+<!-- Action Button -->
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary hover:bg-primary/90 text-white text-lg font-bold transition-all shadow-lg shadow-primary/20">
+<span class="truncate">دخول</span>
+</button>
+<!-- Divider -->
+<div class="flex items-center gap-4 my-8">
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<span class="text-slate-400 text-sm font-medium">أو التسجيل بواسطة</span>
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 h-12 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<img alt="Google" class="w-5 h-5" data-alt="شعار جوجل الملون" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCINYbzC3fYGBxm8Eb_WNStHOnXlDEKRh3g7xsxhicLgXlQnkbK6fiYrzuIIJ21nDx8wV-VlkFBBmHrAHRieVAmNLWbhDcQe_2ZloDq4KXmNBSmjICEu78XpSpvmJgIH405ZrXDa6HT9R1CE993XdIeOEmT62TAOJD1DM3-L4T4UGMhDcnvXIIM3-WWHU24M9ll9F2LS6wGX6hHylg8MDkmpZUdo7avrvsRowd-nGtU6pFIyOZZ7lqiaItcUkGiNK9qUtCVr-Mju09P"/>
+<span class="text-slate-700 dark:text-slate-300 font-bold text-sm">جوجل</span>
+</button>
+<button class="flex items-center justify-center gap-3 h-12 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<img alt="Facebook" class="w-5 h-5" data-alt="شعار فيسبوك الملون" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1HKTS-2DdhZp7dEulLdw92sA62xGO46Vpv1z4tfmk9BuY6Q0KNYlf7nwQJG69wiXofXRd8FUbOW9RCOLsWp1TOwcC3dZjy0jslGNZSbQW8PbaJOM4ymuKIT6_ybcHBuAsfsh9Wp0JphcYukDTZH-gXNLJMzW0YDcrmQE6bUSpixltqC6mtRtCkigZu-2x7p9nPmeXImhVpOa3Ipe0MsUjZ58GtfmTyhY20ZFkJuHWFCZmbFjDG5UrhG7RsLFK-soPtNa5iK2RYp0D"/>
+<span class="text-slate-700 dark:text-slate-300 font-bold text-sm">فيسبوك</span>
+</button>
+</div>
+</div>
+<!-- Spacer -->
+<div class="flex-grow"></div>
+<!-- Footer -->
+<footer class="p-6 text-center max-w-[480px] mx-auto w-full">
+<p class="text-slate-400 text-xs leading-relaxed">
+                بالتسجيل أنت توافق على 
+                <a class="text-primary font-bold underline underline-offset-4" href="#">الشروط والأحكام</a> 
+                و 
+                <a class="text-primary font-bold underline underline-offset-4" href="#">سياسة الخصوصية</a>
+</p>
+</footer>
+</div>
+</body></html>

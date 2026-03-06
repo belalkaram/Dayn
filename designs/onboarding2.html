@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ea03e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .trust-gauge {
+            background: conic-gradient(from 180deg at 50% 50%, #0ea03e 0deg, #0ea03e 180deg, #e2e8f0 180deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Bar -->
+<div class="flex items-center p-4 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 px-4">داين</h2>
+<div class="w-12 h-12"></div> <!-- Spacer for symmetry -->
+</div>
+<!-- Main Content Container -->
+<div class="flex flex-col flex-1 px-6 pb-12">
+<!-- Illustration Area -->
+<div class="flex-1 flex flex-col items-center justify-center py-8">
+<div class="relative w-72 h-72 @container flex items-center justify-center">
+<!-- Trust Score Gauge Visualization -->
+<div class="absolute inset-0 rounded-full border-[12px] border-primary/10"></div>
+<div class="absolute inset-0 rounded-full border-[12px] border-primary border-t-transparent border-l-transparent rotate-[45deg]"></div>
+<!-- Center Content -->
+<div class="flex flex-col items-center justify-center bg-white dark:bg-slate-800 w-48 h-48 rounded-full shadow-xl border border-primary/5">
+<span class="material-symbols-outlined text-primary text-6xl mb-2">shield_with_heart</span>
+<div class="text-3xl font-bold text-primary">850</div>
+<div class="text-sm font-medium text-slate-500 dark:text-slate-400">مؤشر الثقة</div>
+</div>
+<!-- Floating Elements -->
+<div class="absolute top-4 right-4 bg-white dark:bg-slate-800 p-3 rounded-lg shadow-lg border border-primary/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">trending_up</span>
+<span class="text-xs font-bold text-slate-700 dark:text-slate-200">+25 نقطة</span>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="text-center space-y-4 max-w-md mx-auto">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-bold leading-tight">ابني ثقتك المالية</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg font-normal leading-relaxed">
+                    التزامك بالسداد بيزود مؤشر الثقة بتاعك، وده هيفتحلك مميزات تانية قدام.
+                </p>
+</div>
+<!-- Pagination Dots -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-10">
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+<div class="h-2 w-8 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+</div>
+<!-- Footer Action -->
+<div class="mt-auto pt-6">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-xl text-lg transition-all active:scale-[0.98] shadow-lg shadow-primary/20">
+                    التالي
+                </button>
+</div>
+</div>
+</div>
+</body></html>
